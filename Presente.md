@@ -1,4 +1,4 @@
-# Presente (Aplicación para la gestión de asistencias docente)
+#Aplicación para la gestión de asistencias docente
 
 ## Descripción
 Presente es una aplicación web que permite llevar un registro de asistencias de docentes en una institución educativa. La aplicación permite a los docentes registrar sus asistencias, visualizar su historial de asistencias y visualizar un reporte de asistencias. Además, permite a los administradores gestionar los docentes, gestionar las asistencias y visualizar un reporte de asistencias.
